@@ -1,0 +1,27 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.dotnet
+/.gitconfig
+/.vscode
+/AppData
+/CrossDevice
+/Desktop
+/Documents
+/Downloads
+/Favorites
+/Links
+/Music
+/NTUSER.DAT
+/ntuser.dat.LOG1
+/ntuser.dat.LOG2
+/NTUSER.DAT{4186ff1c-95fc-11ef-b25b-a866946649ad}.TM.blf
+/NTUSER.DAT{4186ff1c-95fc-11ef-b25b-a866946649ad}.TMContainer00000000000000000001.regtrans-ms
+/NTUSER.DAT{4186ff1c-95fc-11ef-b25b-a866946649ad}.TMContainer00000000000000000002.regtrans-ms
+/ntuser.ini
+/OneDrive
+/Pictures
+/source
+/Videos
+/WPS Cloud Files
