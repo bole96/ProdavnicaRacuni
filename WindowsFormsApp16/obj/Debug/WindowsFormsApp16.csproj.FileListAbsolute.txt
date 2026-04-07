@@ -1,0 +1,11 @@
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\bin\Debug\WindowsFormsApp16.exe.config
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\bin\Debug\WindowsFormsApp16.exe
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\bin\Debug\WindowsFormsApp16.pdb
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.csproj.AssemblyReference.cache
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.frmProdavnica.resources
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.frmUnosNovog.resources
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.Properties.Resources.resources
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.csproj.GenerateResource.cache
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.csproj.CoreCompileInputs.cache
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.exe
+C:\Users\aleks\Desktop\c#_Forme\WindowsFormsApp16\WindowsFormsApp16\obj\Debug\WindowsFormsApp16.pdb
