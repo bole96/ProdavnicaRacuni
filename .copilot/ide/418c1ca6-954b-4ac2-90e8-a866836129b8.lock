@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-b19426c5-1690-49d4-9fee-dd73c3446cb8.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce fd0b18ac-d0e7-4feb-972f-d3eb2fb5e7cc"
+  },
+  "pid": 3428,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1776337855548,
+  "workspaceFolders": [
+    "c:\\Users\\aleks\\Desktop\\2 GODINA\\Objektno Orjentisano\\c#\\ConsoleApp65"
+  ],
+  "isTrusted": true
+}
